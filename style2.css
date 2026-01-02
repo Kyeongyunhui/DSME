@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&family=Roboto:wght@400;500;900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100%;
+    height: 498px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.bg{
+    width: 100%;
+    height: 498px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(images/sub_visual.jpg);
+    
+}
+#wrapper {
+    width: 100%;
+    height: 100px;
+    background-color: #fff;
+    position: absolute;
+    z-index: 10;
+
+}
+
+nav{
+    width: 1200px;
+    height: 120px;
+    margin: auto;
+}
+
+nav ul{
+    list-style: none;
+}
+
+nav ul li{
+    display: inline-block;
+    padding: 30px 60px 0px 0px;
+}
+li a{
+    text-decoration: none;
+    color: #4f4f4f;
+    font: 700 24px 'Noto Sans KR',sans-serif;
+}
+
+nav img {
+    float: left;
+    padding-top: 30px;
+    padding-right: 120px;
+}
+
+nav::after{
+    content: "";
+    display: block;
+    clear: both;
+}
+
+li a:hover, li a:active {
+    color : #0066b3;
+}
+
+h1{
+    width: 1200px;
+    margin: auto;
+    padding: 128px 0px 26px 0px;
+    font: 900 60px/60px 'Roboto', sans-serif;
+    color: #fff;
+    text-shadow: 4px 4px 4px #002a65;
+}
+
+#main_02{
+    width: 1200px;
+    margin: auto;
+    font: 400 18px/30px 'Noto Sans KR', sans-serif;
+    color: #fff;
+    text-shadow: 4px 4px 4px #002a65;
+}
+
+#s01{
+    height: 66px;
+    text-align: center;
+    border: solid 1px #aaaaaa;
+    padding: 0px;
+}
+
+.c01{
+    width: 1200px;
+    margin: auto;
+}
+
+.c01 div{   
+    width: 200px;
+    height: 66px;
+    border-left: solid 1px #aaaaaa;
+     float: left;
+     font: 400 24px/60px 'Noto Sans KR', sans-serif;
+     color: #4f4f4f;
+     padding-right: 20px;
+}
+
+.c01 div:nth-child(1){
+    width: 60px;
+}
+.c01 div:nth-child(3){
+    border-right: solid 1px #aaaaaa;
+    background-image: url(images/sub_icon2.png);
+}
+.c01 div:nth-child(2){
+    background-image: url(images/sub_icon2.png);
+}
+.c01 img{
+    width: 60px;
+    height: 60px;
+}
+section{
+    padding: 148px 0px;
+    width: 100%;
+    height: 780px;
+    margin: auto;
+    text-align: center;
+}
+#s02{
+    height: 764px;
+    padding: 120px 0px 148px 0px;
+    text-align: center;
+}
+.c02{
+    margin: auto;
+    width: 1000px;
+}
+
+h2{
+    font: 700 48px 'Noto Sans KR', sans-serif;
+    color: #4f4f4f;
+
+}
+
+.c02 p{
+    font: 400 32px 'Noto Sans KR', sans-serif;
+    padding-bottom: 52px;
+    color: #4f4f4f;
+}
+
+.c02 div{
+    width: 268px;
+    height: 268px;
+    float: left;
+    margin-right: 80px;
+    background-image: url(images/sub_icon4.png);
+    background-color: #e9f2f8;
+    padding-top: 192px;
+    font: 400 18px 'Noto Sans KR', sans-serif;
+}
+
+.c02 div:nth-last-child(1){
+    margin-right: 0px;
+    background-image: url(images/sub_icon6.png);
+}
+.c02 div:nth-last-child(2){
+    background-image: url(images/sub_icon5.png);
+}
+
+#s03{
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+.c03{
+    width: 1200px;
+    margin: auto;
+}
+h3{
+    margin: 28px 0px 86px 0px;
+    font: 400 24px 'Noto Sans KR', sans-serif;
+    color: #686868;
+}
+
+h4{
+    font: 700 32px 'Noto Sans KR', sans-serif;
+    color: #0066b3;
+}
+h5{
+    font: 400 20px 'Noto Sans KR', sans-serif;
+    color: #4f4f4f;
+    padding-bottom: 34px;
+}
+p{
+    font: 400 16px/22px 'Noto Sans KR', sans-serif;
+    color: #4f4f4f;
+}
+
+.c03 div div{
+    float: left;
+}
+.c03 div div:nth-child(1){
+    width: 468px;
+    height: 324px;
+}
+
+.c04{
+    text-align: left;
+    width: 684px;
+    height: 324px;
+    padding-left: 32px;
+}
+
+#s04{
+    text-align: center;
+    background-color: #e9f2f8;
+}
+.c05{
+    width: 1200px;
+    margin: auto;
+}
+.c05 div div{
+    float: left;
+}
+.c05 div div:nth-child(2){
+    width: 468px;
+    height: 324px;
+    margin-left: 32px;
+}
+
+.c06{
+    text-align: left;
+    width: 684px;
+    height: 324px;
+    padding-left: 32px;
+}
+
+#s04{
+    text-align: center;
+    background-color: #e9f2f8;
+}
+.c06 h4{
+    padding-bottom: 36px;
+    padding-top: 20px;
+}
+#s05 h4{
+    padding-top: 38px;
+}
+footer{
+    width: 100%;
+    height: 296px;
+    background-color: #4f4f4f;
+    font: 300 16px/80px 'Montserrat', sans-serif;
+    color: #ccc;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.f01{
+    width: 1200px;
+    margin: auto;
+}
+
+.f01 p{
+    float: left;
+    color: #fff;
+    text-align: left;
+    font: 300 16px 'Noto Sans KR', sans-serif;
+    margin-left: 200px;
+}
+
+.f01 div p{
+    padding: 0px;
+    margin: 6px 0px 70px 40px;
+    font: 300 18px 'Noto Sans KR', sans-serif;
+}
+.f01 div p:nth-child(1){
+    margin-left: 200px;
+}
+
+.logo{
+    position: absolute;
+}
+
